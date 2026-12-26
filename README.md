@@ -24,7 +24,7 @@
 <br />
 
 <!-- left side section -->
-- 💻 Currently working at [SmythOS](https://smythos.com) — building Agentic AI systems
+- 💻 Currently working at [Hablu Programmer](https://hablu-programmer.com) — building Agentic AI systems
 - 🌱 Exploring: **AWS**, **DevOps** & Agentic AI architectures
 - 🥅 2026 Goals: Master agentic AI workflows, get AWS certified & grow in open source
 - 🕵️‍♂️ Please have a look at my [Portfolio Site](https://salman-ahamed.vercel.app) for more details about me.
